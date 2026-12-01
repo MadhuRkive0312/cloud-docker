@@ -1,0 +1,5 @@
+PID                 PPID                USER                COMMAND
+9122                9097                10001               python app.py
+11711               9097                10001               sh
+15853               9097                10001               sh
+16020               9097                root                sh -c for d in /proc/[0-9]*; do p=${d#/proc/} ppid=$(awk '/^PPid:/{print $2}' $d/status 2>/dev/null); u=$(awk '/^Uid:/{print $2}' $d/status 2>/dev/null) c=$(tr '\0' ' ' < $d/cmdline 2>/dev/null); echo "$p $ppid $u $c"; done

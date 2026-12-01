@@ -1,0 +1,103 @@
+- macro: cg_container
+  condition: >
+    container.id != host
+    and container.name != ""
+    and container.name != "<NA>"
+
+- macro: cg_spawned_process
+  condition: (evt.type in (execve, execveat) and evt.rawres >= 0)
+
+- macro: cg_open_read
+  condition: (evt.type in (open, openat, openat2) and evt.is_open_read = true and fd.typechar = 'f' and fd.num >= 0)
+
+- macro: cg_open_any
+  condition: (evt.type in (open, openat, openat2) and evt.rawres >= 0)
+
+- list: cg_shell_names
+  items: [bash, sh, zsh, dash, ash]
+
+- list: cg_priv_esc_syscalls
+  items: [setns, mount, umount2, unshare]
+
+- list: cg_priv_esc_allowed_procs
+  items: [runc, containerd-shim, dockerd, containerd]
+
+- list: cg_sensitive_files
+  items: [/etc/shadow, /etc/gshadow]
+
+- list: cg_docker_sockets
+  items: [/var/run/docker.sock, /run/docker.sock]
+
+- list: cg_lab_networks
+  items: ["127.0.0.0/8", "172.16.0.0/12", "10.20.0.0/24"]
+
+- rule: CG Interactive Shell in Production Container
+  desc: Interactive shell started in a container labelled env=production
+  condition: >
+    evt.type in (execve, execveat) and cg_container
+    and proc.name in (cg_shell_names) and proc.tty != 0
+    and container.name = "cg-web"
+  output: >
+    CG shell diagnostic (user=%user.name cmd=%proc.cmdline
+    container=%container.name id=%container.id labels=%container.labels)
+  priority: WARNING
+  tags: [containerguard, shell, mitre_execution]
+
+- rule: CG Privilege Escalation Syscall
+  desc: Detect suspicious namespace and mount syscalls inside containers
+  condition: >
+    evt.type in (cg_priv_esc_syscalls)
+    and evt.rawres >= 0
+    and cg_container
+    and not (proc.name startswith "runc")
+    and not proc.name in (cg_priv_esc_allowed_procs)
+  output: >
+    CG suspicious privilege-escalation syscall
+    (syscall=%evt.type args=%evt.args proc=%proc.name
+    cmd=%proc.cmdline container=%container.name id=%container.id)
+  priority: CRITICAL
+  tags: [containerguard, privesc, mitre_privilege_escalation]
+
+- rule: CG Sensitive File Read
+  desc: Read of /etc/shadow or an SSH key directory inside a container
+  condition: >
+    cg_open_read and cg_container
+    and (fd.name in (cg_sensitive_files)
+         or fd.name contains "/.ssh/")
+  output: >
+    CG sensitive file read (file=%fd.name proc=%proc.name cmd=%proc.cmdline
+    user=%user.name container=%container.name id=%container.id)
+  priority: CRITICAL
+  tags: [containerguard, credential_access, mitre_credential_access]
+
+- rule: CG Unexpected Outbound Connection From Worker
+  desc: Worker container connects to an IPv4 address outside the lab network
+  condition: >
+    evt.type = connect and cg_container and fd.typechar = 4
+    and container.name = "cg-worker"
+    and not fd.snet in (cg_lab_networks)
+  output: >
+    CG unexpected worker outbound (dest=%fd.sip:%fd.sport proc=%proc.name
+    cmd=%proc.cmdline container=%container.name id=%container.id)
+  priority: ERROR
+  tags: [containerguard, network, mitre_exfiltration]
+
+- rule: CG Docker Socket Access
+  desc: Any process in a container opens the Docker socket
+  condition: >
+    cg_open_any and cg_container and fd.name in (cg_docker_sockets)
+  output: >
+    CG docker.sock access (file=%fd.name proc=%proc.name cmd=%proc.cmdline
+    container=%container.name id=%container.id)
+  priority: CRITICAL
+  tags: [containerguard, docker_sock, mitre_privilege_escalation]
+
+- rule: CG Privileged Container Activity
+  desc: Process running inside a privileged container
+  condition: >
+    cg_spawned_process and cg_container and container.privileged = true
+  output: >
+    CG privileged container (proc=%proc.name cmd=%proc.cmdline
+    container=%container.name id=%container.id image=%container.image.repository)
+  priority: CRITICAL
+  tags: [containerguard, privileged, mitre_privilege_escalation]

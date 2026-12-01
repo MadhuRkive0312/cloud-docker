@@ -1,0 +1,88 @@
+services:
+  web:
+    build: ./app
+    image: cg-web:latest
+    container_name: cg-web
+    labels:
+      env: "production"
+    environment:
+      DB_PASS: "ChangeMe123"
+    ports:
+      - "127.0.0.1:8080:8080"
+    networks:
+      lab:
+        ipv4_address: 10.20.0.10
+    user: "10001:10001"
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 256m
+    cpus: 0.50
+    pids_limit: 100
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/', timeout=3)"
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+  db:
+    build: ./postgres
+    image: cg-postgres:16-alpine-hardened
+    container_name: cg-db
+    labels:
+      env: "production"
+    environment:
+      POSTGRES_USER: app
+      POSTGRES_PASSWORD: ChangeMe123
+      POSTGRES_DB: app
+    networks:
+      lab:
+        ipv4_address: 10.20.0.11
+
+  worker:
+    build: ./worker
+    image: cg-worker:latest
+    container_name: cg-worker
+    labels:
+      env: "production"
+      role: "batch"
+    networks:
+      lab:
+        ipv4_address: 10.20.0.12
+    user: "10001:10001"
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=32m
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 128m
+    cpus: 0.25
+    pids_limit: 50
+
+  kali:
+    image: kalilinux/kali-rolling
+    container_name: cg-kali
+    command: sleep infinity
+    labels:
+      env: "attacker"
+    networks:
+      lab:
+        ipv4_address: 10.20.0.99
+
+networks:
+  lab:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 10.20.0.0/24

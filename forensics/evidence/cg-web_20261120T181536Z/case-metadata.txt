@@ -1,0 +1,11 @@
+Case: cg-web
+Container: cg-web
+Container ID: cfde5c8fa1cb65d0800e7099fe94ec6fe48aa1a14d0ee441a5c3aefc814ccbf5
+Image ID: sha256:84bd825c8575fffe65abb2f9f13f7dd4a286611cb7be9d6e58a53ed1bc321653
+Image Reference: cg-web:latest
+Image Inspection Status: Captured by image reference
+Image ID Match: sha256:373fe5c69a3bf7d8a727d14f1c0f200b6ea980179c778b3176017a74cd46d46b
+Image Repo Digests:
+["cg-web@sha256:373fe5c69a3bf7d8a727d14f1c0f200b6ea980179c778b3176017a74cd46d46b"]
+Capture started/completed (UTC): 20261120T181536Z
+Capture completed: 2026-11-20T18:15:43Z

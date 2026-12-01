@@ -1,0 +1,228 @@
+[
+    {
+        "Id": "4e1a7d208628052dadd21d6a1cf270a090aeb8c5e99df7ed62b96206abac547a",
+        "Created": "2026-11-28T07:58:15.673035365Z",
+        "Path": "python",
+        "Args": [
+            "worker.py"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 8749,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-11-28T07:58:19.056549493Z",
+            "FinishedAt": "0001-01-01T00:00:00Z"
+        },
+        "Image": "sha256:2d66eac88b54eb86078c232fa09b305ead441fc48542e594ee5bd2bbe036e7bb",
+        "ResolvConfPath": "/var/lib/docker/containers/4e1a7d208628052dadd21d6a1cf270a090aeb8c5e99df7ed62b96206abac547a/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/4e1a7d208628052dadd21d6a1cf270a090aeb8c5e99df7ed62b96206abac547a/hostname",
+        "HostsPath": "/var/lib/docker/containers/4e1a7d208628052dadd21d6a1cf270a090aeb8c5e99df7ed62b96206abac547a/hosts",
+        "LogPath": "",
+        "Name": "/cg-worker",
+        "RestartCount": 0,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": null,
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "local",
+                "Config": {}
+            },
+            "NetworkMode": "containerguard_lab",
+            "PortBindings": {},
+            "RestartPolicy": {
+                "Name": "no",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": [
+                "ALL"
+            ],
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": true,
+            "SecurityOpt": [
+                "no-new-privileges:true"
+            ],
+            "Tmpfs": {
+                "/tmp": "rw,noexec,nosuid,size=32m"
+            },
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 134217728,
+            "NanoCpus": 250000000,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 268435456,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": 50,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "Storage": {
+            "RootFS": {
+                "Snapshot": {
+                    "Name": "overlayfs"
+                }
+            }
+        },
+        "Mounts": [],
+        "Config": {
+            "Hostname": "4e1a7d208628",
+            "Domainname": "",
+            "User": "10001:10001",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "LANG=C.UTF-8",
+                "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+                "PYTHON_VERSION=3.12.16",
+                "PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c"
+            ],
+            "Cmd": [
+                "python",
+                "worker.py"
+            ],
+            "Image": "cg-worker:latest",
+            "Volumes": null,
+            "WorkingDir": "/worker",
+            "Entrypoint": null,
+            "Labels": {
+                "com.docker.compose.config-hash": "9f44319b4f38bcc1e1bb53c49ad501a2dc3cea65a747887a40ac4675612abdd7",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "",
+                "com.docker.compose.image": "sha256:943986cac3a5cc0d1fb29c140ba5fdb13375e06c90c3f19723c47afa4ad22cb1",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "containerguard",
+                "com.docker.compose.project.config_files": "/mnt/c/ContainerGuard/docker-compose.yml",
+                "com.docker.compose.project.working_dir": "/mnt/c/ContainerGuard",
+                "com.docker.compose.replace": "cg-worker",
+                "com.docker.compose.service": "worker",
+                "com.docker.compose.version": "5.7.0",
+                "desktop.docker.io/wsl-distro": "Ubuntu-24.04",
+                "env": "production",
+                "role": "batch"
+            }
+        },
+        "NetworkSettings": {
+            "SandboxID": "5334a78e618f110f2244987064c4ffb3b0f239ea6a1a35026a288a03fb90e445",
+            "SandboxKey": "/var/run/docker/netns/5334a78e618f",
+            "Ports": {},
+            "Networks": {
+                "containerguard_lab": {
+                    "IPAMConfig": {
+                        "IPv4Address": "10.20.0.12"
+                    },
+                    "Links": null,
+                    "Aliases": [
+                        "cg-worker",
+                        "worker"
+                    ],
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "8e8d06a17e64780666b641552aa854f207bc0839a704fea089d55040fdc23d9d",
+                    "EndpointID": "3ce29262bc4b17d91597e46154d32c31d9edece04916b8c63a1c95acfdf83bc4",
+                    "Gateway": "10.20.0.1",
+                    "IPAddress": "10.20.0.12",
+                    "MacAddress": "06:e1:de:ca:83:f1",
+                    "IPPrefixLen": 24,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "cg-worker",
+                        "worker",
+                        "4e1a7d208628"
+                    ]
+                }
+            }
+        },
+        "ImageManifestDescriptor": {
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "digest": "sha256:943986cac3a5cc0d1fb29c140ba5fdb13375e06c90c3f19723c47afa4ad22cb1",
+            "size": 1619,
+            "platform": {
+                "architecture": "amd64",
+                "os": "linux"
+            }
+        }
+    }
+]

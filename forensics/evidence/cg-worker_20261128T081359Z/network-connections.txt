@@ -1,0 +1,11 @@
+===== /proc/net/tcp =====
+  sl  local_address rem_address   st tx_queue rx_queue tr tm->when retrnsmt   uid  timeout inode                                                     
+   0: 0B00007F:A3E3 00000000:0000 0A 00000000:00000000 00:00000000 00000000     0        0 229026 1 0000000000000000 100 0 0 10 0                    
+   1: 0C00140A:B7F0 01010101:01BB 06 00000000:00000000 03:0000144E 00000000     0        0 0 3 0000000000000000                                      
+===== /proc/net/tcp6 =====
+  sl  local_address                         remote_address                        st tx_queue rx_queue tr tm->when retrnsmt   uid  timeout inode
+===== /proc/net/udp =====
+   sl  local_address rem_address   st tx_queue rx_queue tr tm->when retrnsmt   uid  timeout inode ref pointer drops            
+ 1906: 0B00007F:860B 00000000:0000 07 00000000:00000000 00:00000000 00000000     0        0 229025 2 0000000000000000 0        
+===== /proc/net/udp6 =====
+  sl  local_address                         remote_address                        st tx_queue rx_queue tr tm->when retrnsmt   uid  timeout inode ref pointer drops

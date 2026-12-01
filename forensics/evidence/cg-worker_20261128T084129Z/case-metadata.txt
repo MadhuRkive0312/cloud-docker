@@ -1,0 +1,11 @@
+Case: cg-worker
+Container: cg-worker
+Container ID: 4e1a7d208628052dadd21d6a1cf270a090aeb8c5e99df7ed62b96206abac547a
+Image ID: sha256:2d66eac88b54eb86078c232fa09b305ead441fc48542e594ee5bd2bbe036e7bb
+Image Reference: cg-worker:latest
+Image Inspection Status: Captured by image reference
+Image ID Match: sha256:4b794ce6497d0c49b5fcbfbd56761b67b354c3bd6f7318de020e394dba9ae9fa
+Image Repo Digests:
+["cg-worker@sha256:4b794ce6497d0c49b5fcbfbd56761b67b354c3bd6f7318de020e394dba9ae9fa"]
+Capture started/completed (UTC): 20261128T084129Z
+Capture completed: 2026-11-28T08:41:34Z

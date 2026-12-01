@@ -1,0 +1,26 @@
+python app.py 
+sh 
+sh -c for d in /proc/[0-9]*; do p=${d#/proc/}
+ppid=$(awk '/^PPid:/{print $2}' $d/status 2>/dev/null); u=$(awk '/^Uid:/{print $2}' $d/status 2>/dev/null)
+c=$(tr '\0' ' ' < $d/cmdline 2>/dev/null); echo "$p $ppid $u $c"; done 
+sh -c for d in /proc/[0-9]*; do p=${d#/proc/}
+ppid=$(awk '/^PPid:/{print $2}' $d/status 2>/dev/null); u=$(awk '/^Uid:/{print $2}' $d/status 2>/dev/null)
+c=$(tr '\0' ' ' < $d/cmdline 2>/dev/null); echo "$p $ppid $u $c"; done 
+sh -c 
+if command -v ps >/dev/null 2>&1; then
+    ps -ef
+else
+    for p in /proc/[0-9]*; do
+        [ -r "$p/cmdline" ] && tr "\\0" " " < "$p/cmdline" && echo
+    done
+fi
+ 
+sh -c for d in /proc/[0-9]*; do p=${d#/proc/}
+ppid=$(awk '/^PPid:/{print $2}' $d/status 2>/dev/null); u=$(awk '/^Uid:/{print $2}' $d/status 2>/dev/null)
+c=$(tr '\0' ' ' < $d/cmdline 2>/dev/null); echo "$p $ppid $u $c"; done 
+sh -c for d in /proc/[0-9]*; do p=${d#/proc/}
+ppid=$(awk '/^PPid:/{print $2}' $d/status 2>/dev/null); u=$(awk '/^Uid:/{print $2}' $d/status 2>/dev/null)
+c=$(tr '\0' ' ' < $d/cmdline 2>/dev/null); echo "$p $ppid $u $c"; done 
+sh -c for d in /proc/[0-9]*; do p=${d#/proc/}
+ppid=$(awk '/^PPid:/{print $2}' $d/status 2>/dev/null); u=$(awk '/^Uid:/{print $2}' $d/status 2>/dev/null)
+c=$(tr '\0' ' ' < $d/cmdline 2>/dev/null); echo "$p $ppid $u $c"; done 

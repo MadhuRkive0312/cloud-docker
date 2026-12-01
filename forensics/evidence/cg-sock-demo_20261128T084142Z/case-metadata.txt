@@ -1,0 +1,12 @@
+Case: cg-sock-demo
+Container: cg-sock-demo
+Container ID: 
+Image ID: 
+Image Reference: 
+Image Inspection Status: UNAVAILABLE - image not present locally
+Image ID Match: 
+unavailable
+Image Repo Digests:
+Unavailable - original image is not present locally
+Capture started/completed (UTC): 20261128T084142Z
+Capture completed: 2026-11-28T08:41:44Z

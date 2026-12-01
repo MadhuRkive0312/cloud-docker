@@ -1,0 +1,11 @@
+json_output: true
+json_include_output_property: true
+json_include_tags_property: true
+
+file_output:
+  enabled: true
+  keep_alive: true
+  filename: /var/log/falco/events.json
+
+# Evaluate all matching rules for an event
+rule_matching: all

@@ -1,0 +1,299 @@
+[
+    {
+        "Id": "eb6a68558895fd8ab943ed5e898f73882505aedfd909152dfdfb9a770dcb14e9",
+        "Created": "2026-11-28T07:58:15.673571886Z",
+        "Path": "python",
+        "Args": [
+            "app.py"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 9122,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-11-28T08:02:20.333202475Z",
+            "FinishedAt": "0001-01-01T00:00:00Z",
+            "Health": {
+                "Status": "healthy",
+                "FailingStreak": 0,
+                "Log": [
+                    {
+                        "Start": "2026-11-28T08:10:39.269749296Z",
+                        "End": "2026-11-28T08:10:39.466842209Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-11-28T08:11:06.462378732Z",
+                        "End": "2026-11-28T08:11:06.730199028Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-11-28T08:11:34.235856336Z",
+                        "End": "2026-11-28T08:11:34.444725191Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-11-28T08:12:08.949594701Z",
+                        "End": "2026-11-28T08:12:02.018388506Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-11-28T08:12:29.519138771Z",
+                        "End": "2026-11-28T08:12:29.70807217Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    }
+                ]
+            }
+        },
+        "Image": "sha256:4d60369a68455ac8fd8295b6159174de0838b00fc960e774566dc4e9920d9429",
+        "ResolvConfPath": "/var/lib/docker/containers/eb6a68558895fd8ab943ed5e898f73882505aedfd909152dfdfb9a770dcb14e9/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/eb6a68558895fd8ab943ed5e898f73882505aedfd909152dfdfb9a770dcb14e9/hostname",
+        "HostsPath": "/var/lib/docker/containers/eb6a68558895fd8ab943ed5e898f73882505aedfd909152dfdfb9a770dcb14e9/hosts",
+        "LogPath": "",
+        "Name": "/cg-web",
+        "RestartCount": 0,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "",
+        "ExecIDs": [
+            "d282a169b3dadbc9d6fa5ff06cd4941054a0bd92a47831218d039f5babdfa80d",
+            "fd2568010e2913e861a36e03d87f747187969b18a5a84f3ecf5edd89a132bccd",
+            "fca386de074a95e8b7854ab36506058cbcf81d05c4197378bcf70c89ad2ff512",
+            "60d9591dbc340063f159d6c567b8c76160cd3ad4339bcda964ec0a5c4e879ab1",
+            "7e81f9c03adb2a475cfe1ca6e554bc28e57391d1d7d7d7549a9f7221496a6e3d"
+        ],
+        "HostConfig": {
+            "Binds": null,
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "local",
+                "Config": {}
+            },
+            "NetworkMode": "containerguard_lab",
+            "PortBindings": {
+                "8080/tcp": [
+                    {
+                        "HostIp": "127.0.0.1",
+                        "HostPort": "8080"
+                    }
+                ]
+            },
+            "RestartPolicy": {
+                "Name": "no",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": [
+                "ALL"
+            ],
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": true,
+            "SecurityOpt": [
+                "no-new-privileges:true"
+            ],
+            "Tmpfs": {
+                "/tmp": "rw,noexec,nosuid,size=64m"
+            },
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 268435456,
+            "NanoCpus": 500000000,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 536870912,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": 100,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "Storage": {
+            "RootFS": {
+                "Snapshot": {
+                    "Name": "overlayfs"
+                }
+            }
+        },
+        "Mounts": [],
+        "Config": {
+            "Hostname": "eb6a68558895",
+            "Domainname": "",
+            "User": "10001:10001",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "ExposedPorts": {
+                "8080/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "DB_PASS=ChangeMe123",
+                "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "LANG=C.UTF-8",
+                "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+                "PYTHON_VERSION=3.12.16",
+                "PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c"
+            ],
+            "Cmd": [
+                "python",
+                "app.py"
+            ],
+            "Healthcheck": {
+                "Test": [
+                    "CMD",
+                    "python",
+                    "-c",
+                    "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/', timeout=3)"
+                ],
+                "Interval": 30000000000,
+                "Timeout": 5000000000,
+                "StartPeriod": 10000000000,
+                "Retries": 3
+            },
+            "Image": "cg-web:latest",
+            "Volumes": null,
+            "WorkingDir": "/app",
+            "Entrypoint": null,
+            "Labels": {
+                "com.docker.compose.config-hash": "2c4569e5bc1e6646c7c704e6821c716185fd70531d739ac93cd56f987500fa7c",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "",
+                "com.docker.compose.image": "sha256:09bca2203469e064dc5066f36c1afc3e5cfc6b073116da5a1357546805afaeab",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "containerguard",
+                "com.docker.compose.project.config_files": "/mnt/c/ContainerGuard/docker-compose.yml",
+                "com.docker.compose.project.working_dir": "/mnt/c/ContainerGuard",
+                "com.docker.compose.replace": "cg-web",
+                "com.docker.compose.service": "web",
+                "com.docker.compose.version": "5.7.0",
+                "desktop.docker.io/wsl-distro": "Ubuntu-24.04",
+                "env": "production"
+            }
+        },
+        "NetworkSettings": {
+            "SandboxID": "450a9023703ceb67d87abbfabe833cd35c1d0151ce2c7ed399b34ecd49b255b1",
+            "SandboxKey": "/var/run/docker/netns/450a9023703c",
+            "Ports": {
+                "8080/tcp": [
+                    {
+                        "HostIp": "127.0.0.1",
+                        "HostPort": "8080"
+                    }
+                ]
+            },
+            "Networks": {
+                "containerguard_lab": {
+                    "IPAMConfig": {
+                        "IPv4Address": "10.20.0.10"
+                    },
+                    "Links": null,
+                    "Aliases": [
+                        "cg-web",
+                        "web"
+                    ],
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "8e8d06a17e64780666b641552aa854f207bc0839a704fea089d55040fdc23d9d",
+                    "EndpointID": "6b3cb2c62cbb07668139e1857ce75f9e427c0d48b94b8187b7394dbf816404e2",
+                    "Gateway": "10.20.0.1",
+                    "IPAddress": "10.20.0.10",
+                    "MacAddress": "26:d7:a8:20:24:f6",
+                    "IPPrefixLen": 24,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "cg-web",
+                        "web",
+                        "eb6a68558895"
+                    ]
+                }
+            }
+        },
+        "ImageManifestDescriptor": {
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "digest": "sha256:09bca2203469e064dc5066f36c1afc3e5cfc6b073116da5a1357546805afaeab",
+            "size": 1622,
+            "platform": {
+                "architecture": "amd64",
+                "os": "linux"
+            }
+        }
+    }
+]

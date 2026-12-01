@@ -1,0 +1,11 @@
+python app.py 
+sh 
+sh -c 
+if command -v ps >/dev/null 2>&1; then
+    ps -ef
+else
+    for p in /proc/[0-9]*; do
+        [ -r "$p/cmdline" ] && tr "\\0" " " < "$p/cmdline" && echo
+    done
+fi
+ 

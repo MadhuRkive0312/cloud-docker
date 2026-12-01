@@ -1,0 +1,49 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>ContainerGuard Incident Report</title>
+<style>
+body{font:15px Arial;margin:35px auto;max-width:1000px;padding:0 20px;color:#202833}
+h1,h2{color:#17365d}table{border-collapse:collapse;width:100%}
+td,th{border:1px solid #ccc;padding:9px;text-align:left;overflow-wrap:anywhere}
+th{background:#edf2f7}.tag{background:#e8f3e8;padding:5px 9px}
+</style></head><body>
+<h1>ContainerGuard Forensic Incident Report</h1>
+<p><b>Case:</b> cg-web_20261120T181536Z</p>
+<p><b>Generated (UTC):</b> 2026-11-22T10:15:31.093842+00:00</p>
+<h2>1. Incident Summary</h2>
+<p>Forensic evidence was collected from container <b>cg-web</b>.
+This report records the available container metadata, event timeline and
+integrity hashes. Validate findings against the original evidence before
+making incident conclusions.</p>
+<h2>2. Container Identifiers</h2>
+<table>
+<tr><th>Case</th><td>cg-web</td></tr>
+<tr><th>Container</th><td>cg-web</td></tr>
+<tr><th>Container ID</th><td>cfde5c8fa1cb65d0800e7099fe94ec6fe48aa1a14d0ee441a5c3aefc814ccbf5</td></tr>
+<tr><th>Image ID</th><td>sha256:84bd825c8575fffe65abb2f9f13f7dd4a286611cb7be9d6e58a53ed1bc321653</td></tr>
+<tr><th>Image Reference</th><td>cg-web:latest</td></tr>
+<tr><th>Image Inspection Status</th><td>Captured by image reference</td></tr>
+<tr><th>Image ID Match</th><td>sha256:373fe5c69a3bf7d8a727d14f1c0f200b6ea980179c778b3176017a74cd46d46b</td></tr>
+<tr><th>Capture started/completed (UTC)</th><td>20261120T181536Z</td></tr>
+<tr><th>Capture completed</th><td>2026-11-20T18:15:43Z</td></tr></table>
+<h2>3. Alert Timeline</h2>
+<p>No matching watcher alert was recorded for this case.</p>
+<h2>4. Evidence Artifacts and SHA-256</h2>
+<table><tr><th>Artifact</th><th>SHA-256</th></tr>
+<tr><td>case-metadata.txt</td><td>a8aeed77f57ee495fee93b06ca9c113cebba301c4e85d0d091268f2d9fd6031d</td></tr><tr><td>container-inspect.json</td><td>5c2a32696ebce377b9568293b24af092a0ffba9ed06e58f43873b3d34e6c0d96</td></tr><tr><td>container-logs.txt</td><td>d3e84d7e4259e98ad01977899d8e4655178ed40705bc7167250b657c285ac76a</td></tr><tr><td>container-stats.txt</td><td>23fbe30d6caf81cfbcbace047c159d0d65a1a48e6145ed43afc56b13a1317811</td></tr><tr><td>filesystem-diff.txt</td><td>e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855</td></tr><tr><td>image-inspect-error.txt</td><td>e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855</td></tr><tr><td>image-inspect.json</td><td>cabf9706fd82cd4d6463a67ebf1079cde78b7345409b3534c9a3775405d267e5</td></tr><tr><td>network-state.json</td><td>e35efb9cb2d6f44654add5979bd6e58bba34724bb98e35d710a8d4b8f672e46f</td></tr><tr><td>process-tree.txt</td><td>4b26ba67d559a83212f1dea406a5f089f5cfed607b4c491a59888080b38ac5ee</td></tr>
+</table>
+<h2>5. Indicators and Observations</h2>
+<ul>
+<li>Container name: cg-web</li>
+<li>Container ID: cfde5c8fa1cb65d0800e7099fe94ec6fe48aa1a14d0ee441a5c3aefc814ccbf5</li>
+<li>Image ID: sha256:84bd825c8575fffe65abb2f9f13f7dd4a286611cb7be9d6e58a53ed1bc321653</li>
+<li>Image inspection status: Captured by image reference</li>
+</ul>
+<h2>6. Recommended Response</h2>
+<ol><li>Preserve the original archive and its SHA-256 value.</li>
+<li>Validate the alert and correlate it with application and host logs.</li>
+<li>Isolate the affected container if compromise is confirmed.</li>
+<li>Inspect suspicious processes, filesystem changes and network activity.</li>
+<li>Rebuild from a trusted image and rotate potentially exposed credentials.</li></ol>
+<p><b>Integrity note:</b> Artifact hashes are calculated from the files present
+when this report is generated. Verify the archive separately using SHA-256.</p>
+</body></html>

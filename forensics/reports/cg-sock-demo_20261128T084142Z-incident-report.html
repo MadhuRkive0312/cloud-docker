@@ -1,0 +1,50 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>ContainerGuard Incident Report</title>
+<style>
+body{font:15px Arial;margin:35px auto;max-width:1000px;padding:0 20px;color:#202833}
+h1,h2{color:#17365d}table{border-collapse:collapse;width:100%}
+td,th{border:1px solid #ccc;padding:9px;text-align:left;overflow-wrap:anywhere}
+th{background:#edf2f7}.tag{background:#e8f3e8;padding:5px 9px}
+</style></head><body>
+<h1>ContainerGuard Forensic Incident Report</h1>
+<p><b>Case:</b> cg-sock-demo_20261128T084142Z</p>
+<p><b>Generated (UTC):</b> 2026-11-28T08:46:00.560568+00:00</p>
+<h2>1. Incident Summary</h2>
+<p>Forensic evidence was collected from container <b>cg-sock-demo</b>.
+This report records the available container metadata, event timeline and
+integrity hashes. Validate findings against the original evidence before
+making incident conclusions.</p>
+<h2>2. Container Identifiers</h2>
+<table>
+<tr><th>Case</th><td>cg-sock-demo</td></tr>
+<tr><th>Container</th><td>cg-sock-demo</td></tr>
+<tr><th>Container ID</th><td></td></tr>
+<tr><th>Image ID</th><td></td></tr>
+<tr><th>Image Reference</th><td></td></tr>
+<tr><th>Image Inspection Status</th><td>UNAVAILABLE - image not present locally</td></tr>
+<tr><th>Image ID Match</th><td></td></tr>
+<tr><th>Capture started/completed (UTC)</th><td>20261128T084142Z</td></tr>
+<tr><th>Capture completed</th><td>2026-11-28T08:41:44Z</td></tr></table>
+<h2>3. Alert Timeline</h2>
+<ul><li>2026-11-28T08:14:07.375538+00:00 rule=CG Docker Socket Access container=cg-sock-demo id=92c82c02c13a</li><li>2026-11-28T08:14:07.856199+00:00 rule=CG Docker Socket Access container=cg-sock-demo id=92c82c02c13a</li><li>2026-11-28T08:14:08.092914+00:00 rule=CG Docker Socket Access container=cg-sock-demo id=92c82c02c13a</li><li>2026-11-28T08:41:42.357113+00:00 rule=CG Docker Socket Access container=cg-sock-demo id=ca7552b9b1af</li><li>2026-11-28T08:41:45.032377+00:00 rule=CG Docker Socket Access container=cg-sock-demo id=ca7552b9b1af</li><li>2026-11-28T08:41:45.237787+00:00 rule=CG Docker Socket Access container=cg-sock-demo id=ca7552b9b1af</li></ul>
+
+<h2>4. Evidence Artifacts and SHA-256</h2>
+<table><tr><th>Artifact</th><th>SHA-256</th></tr>
+<tr><td>case-metadata.txt</td><td>61f1a18cebbc67cf066c781193cf27090bde18f4a5f1b2f57887210d67780fb1</td></tr><tr><td>container-inspect.json</td><td>37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570</td></tr><tr><td>container-logs.txt</td><td>9351438488dfd159de1892f4a998659a67ac22a9255894dfe41ebe8367f06a9d</td></tr><tr><td>container-processes.txt</td><td>9351438488dfd159de1892f4a998659a67ac22a9255894dfe41ebe8367f06a9d</td></tr><tr><td>container-stats.txt</td><td>9351438488dfd159de1892f4a998659a67ac22a9255894dfe41ebe8367f06a9d</td></tr><tr><td>filesystem-diff.txt</td><td>9351438488dfd159de1892f4a998659a67ac22a9255894dfe41ebe8367f06a9d</td></tr><tr><td>image-inspect-error.txt</td><td>1ccec335399f7927234ea85a3e7ef0d746596e85983fd2a5dd11dad37cc5075a</td></tr><tr><td>image-inspect.json</td><td>37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570</td></tr><tr><td>network-connections.txt</td><td>9351438488dfd159de1892f4a998659a67ac22a9255894dfe41ebe8367f06a9d</td></tr><tr><td>network-state.json</td><td>e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855</td></tr><tr><td>process-tree.txt</td><td>9351438488dfd159de1892f4a998659a67ac22a9255894dfe41ebe8367f06a9d</td></tr>
+</table>
+<h2>5. Indicators and Observations</h2>
+<ul>
+<li>Container name: cg-sock-demo</li>
+<li>Container ID: </li>
+<li>Image ID: </li>
+<li>Image inspection status: UNAVAILABLE - image not present locally</li>
+</ul>
+<h2>6. Recommended Response</h2>
+<ol><li>Preserve the original archive and its SHA-256 value.</li>
+<li>Validate the alert and correlate it with application and host logs.</li>
+<li>Isolate the affected container if compromise is confirmed.</li>
+<li>Inspect suspicious processes, filesystem changes and network activity.</li>
+<li>Rebuild from a trusted image and rotate potentially exposed credentials.</li></ol>
+<p><b>Integrity note:</b> Artifact hashes are calculated from the files present
+when this report is generated. Verify the archive separately using SHA-256.</p>
+</body></html>

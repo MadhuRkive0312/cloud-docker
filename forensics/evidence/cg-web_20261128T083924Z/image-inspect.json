@@ -1,0 +1,68 @@
+[
+    {
+        "Id": "sha256:937afdff4c156d76d9c1fce6929f749c0657b21a12f114d675362b1a290a7a7b",
+        "RepoTags": [
+            "cg-web:latest"
+        ],
+        "RepoDigests": [
+            "cg-web@sha256:937afdff4c156d76d9c1fce6929f749c0657b21a12f114d675362b1a290a7a7b"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-11-28T07:58:14.018973384Z",
+        "Config": {
+            "User": "10001:10001",
+            "ExposedPorts": {
+                "8080/tcp": {}
+            },
+            "Env": [
+                "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "LANG=C.UTF-8",
+                "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+                "PYTHON_VERSION=3.12.16",
+                "PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c"
+            ],
+            "Cmd": [
+                "python",
+                "app.py"
+            ],
+            "WorkingDir": "/app",
+            "Labels": {
+                "com.docker.compose.project": "containerguard",
+                "com.docker.compose.service": "web",
+                "com.docker.compose.version": "5.7.0"
+            },
+            "ArgsEscaped": true
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 214151691,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+                "sha256:dc8af65e94dc68431087c659ec8fe872bd0554ddbfd8c82fdab7ce035d778857",
+                "sha256:e1beed03d15a898c7106b87ab2c37ddd392bd1f69b08600b6c886b5b80bc1ae6",
+                "sha256:7283aa26293991a17d79b1cdb1da7786e3242b5caa67439cec6964ee545ff2b8",
+                "sha256:2e08719ea415fbc0e04c5cfc1b44608628d1063cacc31286a100a5f91168da4c",
+                "sha256:5d0294a1c42617843c9fe2eb79df5067572c8a6b2aff008ca7717d62f6bf4cf4",
+                "sha256:c48da3a1b7da76a601602602dd9ce2ea7cd16fc4ee9af3d5c25c158ca0a35a56"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-11-28T08:15:43.11693526Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.oci.image.index.v1+json",
+            "digest": "sha256:937afdff4c156d76d9c1fce6929f749c0657b21a12f114d675362b1a290a7a7b",
+            "size": 856
+        },
+        "Identity": {
+            "Build": [
+                {
+                    "Ref": "ncnx4oajw23hozv1oy0t1ukds",
+                    "CreatedAt": "2026-11-28T08:15:43.132475261Z"
+                }
+            ]
+        }
+    }
+]

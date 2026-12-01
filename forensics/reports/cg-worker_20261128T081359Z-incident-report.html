@@ -1,0 +1,50 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>ContainerGuard Incident Report</title>
+<style>
+body{font:15px Arial;margin:35px auto;max-width:1000px;padding:0 20px;color:#202833}
+h1,h2{color:#17365d}table{border-collapse:collapse;width:100%}
+td,th{border:1px solid #ccc;padding:9px;text-align:left;overflow-wrap:anywhere}
+th{background:#edf2f7}.tag{background:#e8f3e8;padding:5px 9px}
+</style></head><body>
+<h1>ContainerGuard Forensic Incident Report</h1>
+<p><b>Case:</b> cg-worker_20261128T081359Z</p>
+<p><b>Generated (UTC):</b> 2026-11-28T08:15:07.612852+00:00</p>
+<h2>1. Incident Summary</h2>
+<p>Forensic evidence was collected from container <b>cg-worker</b>.
+This report records the available container metadata, event timeline and
+integrity hashes. Validate findings against the original evidence before
+making incident conclusions.</p>
+<h2>2. Container Identifiers</h2>
+<table>
+<tr><th>Case</th><td>cg-worker</td></tr>
+<tr><th>Container</th><td>cg-worker</td></tr>
+<tr><th>Container ID</th><td>4e1a7d208628052dadd21d6a1cf270a090aeb8c5e99df7ed62b96206abac547a</td></tr>
+<tr><th>Image ID</th><td>sha256:2d66eac88b54eb86078c232fa09b305ead441fc48542e594ee5bd2bbe036e7bb</td></tr>
+<tr><th>Image Reference</th><td>cg-worker:latest</td></tr>
+<tr><th>Image Inspection Status</th><td>Captured by image ID</td></tr>
+<tr><th>Image ID Match</th><td>sha256:2d66eac88b54eb86078c232fa09b305ead441fc48542e594ee5bd2bbe036e7bb</td></tr>
+<tr><th>Capture started/completed (UTC)</th><td>20261128T081359Z</td></tr>
+<tr><th>Capture completed</th><td>2026-11-28T08:14:06Z</td></tr></table>
+<h2>3. Alert Timeline</h2>
+<ul><li>2026-11-28T08:13:59.356616+00:00 rule=CG Unexpected Outbound Connection From Worker container=cg-worker id=4e1a7d208628</li></ul>
+
+<h2>4. Evidence Artifacts and SHA-256</h2>
+<table><tr><th>Artifact</th><th>SHA-256</th></tr>
+<tr><td>case-metadata.txt</td><td>205bc74f4c3240f8060f163b7c5f59b1c238b446a131960839f9da32ece7f65b</td></tr><tr><td>container-inspect.json</td><td>f370b7e4e3ba6c870696b68b0068b17f205a8335b7b0652d81ecbbfb1430ef83</td></tr><tr><td>container-logs.txt</td><td>e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855</td></tr><tr><td>container-processes.txt</td><td>4b10f7c342c0a1c3078e890221c799aaca1b6d75036071052e1e83ed8143d22a</td></tr><tr><td>container-stats.txt</td><td>dcec07d77e2dfc38cd3b7a82c0dcd8438eafe02b982ba5fd2da3cdda6a5c4f42</td></tr><tr><td>filesystem-diff.txt</td><td>e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855</td></tr><tr><td>image-inspect-error.txt</td><td>e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855</td></tr><tr><td>image-inspect.json</td><td>791b2c9c10c734f89ee23b6e2a96659fc59ee6c27e0f49d4fa926d5b544b10d6</td></tr><tr><td>network-connections.txt</td><td>849192bd4f66521809692d1e081163316fd56d05a7afefa7e49340b4cd67f09b</td></tr><tr><td>network-state.json</td><td>733b45c9ea6a8846564ecb0898ded28ddff4819620f45b081543066f9dfa46cc</td></tr><tr><td>process-tree.txt</td><td>ac6f17a0e18865ae6a31fa6e89e77376fa43b3365b84b9f35090c6c8261bec13</td></tr>
+</table>
+<h2>5. Indicators and Observations</h2>
+<ul>
+<li>Container name: cg-worker</li>
+<li>Container ID: 4e1a7d208628052dadd21d6a1cf270a090aeb8c5e99df7ed62b96206abac547a</li>
+<li>Image ID: sha256:2d66eac88b54eb86078c232fa09b305ead441fc48542e594ee5bd2bbe036e7bb</li>
+<li>Image inspection status: Captured by image ID</li>
+</ul>
+<h2>6. Recommended Response</h2>
+<ol><li>Preserve the original archive and its SHA-256 value.</li>
+<li>Validate the alert and correlate it with application and host logs.</li>
+<li>Isolate the affected container if compromise is confirmed.</li>
+<li>Inspect suspicious processes, filesystem changes and network activity.</li>
+<li>Rebuild from a trusted image and rotate potentially exposed credentials.</li></ol>
+<p><b>Integrity note:</b> Artifact hashes are calculated from the files present
+when this report is generated. Verify the archive separately using SHA-256.</p>
+</body></html>

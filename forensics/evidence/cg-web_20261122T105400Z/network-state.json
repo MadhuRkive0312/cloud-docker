@@ -1,0 +1,28 @@
+{
+  "containerguard_lab": {
+    "IPAMConfig": {
+      "IPv4Address": "10.20.0.10"
+    },
+    "Links": null,
+    "Aliases": [
+      "cg-web",
+      "web"
+    ],
+    "DriverOpts": null,
+    "GwPriority": 0,
+    "NetworkID": "8e8d06a17e64780666b641552aa854f207bc0839a704fea089d55040fdc23d9d",
+    "EndpointID": "8e11cb211a02e5b17107d8359ce38af33416a570d1550a3ababa8287ca4bdc5e",
+    "Gateway": "10.20.0.1",
+    "IPAddress": "10.20.0.10",
+    "MacAddress": "52:81:ad:7c:94:83",
+    "IPPrefixLen": 24,
+    "IPv6Gateway": "",
+    "GlobalIPv6Address": "",
+    "GlobalIPv6PrefixLen": 0,
+    "DNSNames": [
+      "cg-web",
+      "web",
+      "1e6eac09853d"
+    ]
+  }
+}

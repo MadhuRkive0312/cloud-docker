@@ -1,0 +1,57 @@
+ContainerGuard - CIS Docker Benchmark Comparison
+Date: Fri Nov 20 18:11:49 UTC 2026
+
+===== trivy/reports/cis-before.txt =====
+[WARN]       * Privileges not restricted: cg-worker
+[WARN]       * Privileges not restricted: cg-kali
+[WARN] 5.27 - Ensure that container health is checked at runtime (Automated)
+[WARN]       * Health check not set: cg-web
+[WARN]       * Health check not set: cg-db
+[WARN]       * Health check not set: cg-worker
+[WARN]       * Health check not set: cg-kali
+[WARN] 5.29 - Ensure that the PIDs cgroup limit is used (Automated)
+[WARN]       * PIDs limit not set: cg-web
+[WARN]       * PIDs limit not set: cg-db
+[WARN]       * PIDs limit not set: cg-worker
+[WARN]       * PIDs limit not set: cg-kali
+[PASS] 5.30 - Ensure that Docker's default bridge 'docker0' is not used (Manual)
+[PASS] 5.31 - Ensure that the host's user namespaces are not shared (Automated)
+[PASS] 5.32 - Ensure that the Docker socket is not mounted inside any containers (Automated)
+[PASS] 7.1 - Ensure that the minimum number of manager nodes have been created in a swarm (Automated) (Swarm mode not enabled)
+[PASS] 7.2 - Ensure that swarm services are bound to a specific host interface (Automated) (Swarm mode not enabled)
+[PASS] 7.3 - Ensure that all Docker swarm overlay networks are encrypted (Automated)
+[PASS] 7.4 - Ensure that Docker's secret management commands are used for managing secrets in a swarm cluster (Manual) (Swarm mode not enabled)
+[PASS] 7.5 - Ensure that swarm manager is run in auto-lock mode (Automated) (Swarm mode not enabled)
+[PASS] 7.6 - Ensure that the swarm manager auto-lock key is rotated periodically (Manual) (Swarm mode not enabled)
+[PASS] 7.7 - Ensure that node certificates are rotated as appropriate (Manual) (Swarm mode not enabled)
+[PASS] 7.8 - Ensure that CA certificates are rotated as appropriate (Manual) (Swarm mode not enabled)
+[PASS] 7.9 - Ensure that management plane traffic is separated from data plane traffic (Manual) (Swarm mode not enabled)
+[INFO] Score: 5
+
+===== trivy/reports/cis-after.txt =====
+[PASS] 5.22 - Ensure the default seccomp profile is not Disabled (Automated)
+[PASS] 5.25 - Ensure that cgroup usage is confirmed (Automated)
+[WARN] 5.26 - Ensure that the container is restricted from acquiring additional privileges (Automated)
+[WARN]       * Privileges not restricted: cg-db
+[WARN]       * Privileges not restricted: cg-kali
+[WARN] 5.27 - Ensure that container health is checked at runtime (Automated)
+[WARN]       * Health check not set: cg-db
+[WARN]       * Health check not set: cg-worker
+[WARN]       * Health check not set: cg-kali
+[WARN] 5.29 - Ensure that the PIDs cgroup limit is used (Automated)
+[WARN]       * PIDs limit not set: cg-db
+[WARN]       * PIDs limit not set: cg-kali
+[PASS] 5.30 - Ensure that Docker's default bridge 'docker0' is not used (Manual)
+[PASS] 5.31 - Ensure that the host's user namespaces are not shared (Automated)
+[PASS] 5.32 - Ensure that the Docker socket is not mounted inside any containers (Automated)
+[PASS] 7.1 - Ensure that the minimum number of manager nodes have been created in a swarm (Automated) (Swarm mode not enabled)
+[PASS] 7.2 - Ensure that swarm services are bound to a specific host interface (Automated) (Swarm mode not enabled)
+[PASS] 7.3 - Ensure that all Docker swarm overlay networks are encrypted (Automated)
+[PASS] 7.4 - Ensure that Docker's secret management commands are used for managing secrets in a swarm cluster (Manual) (Swarm mode not enabled)
+[PASS] 7.5 - Ensure that swarm manager is run in auto-lock mode (Automated) (Swarm mode not enabled)
+[PASS] 7.6 - Ensure that the swarm manager auto-lock key is rotated periodically (Manual) (Swarm mode not enabled)
+[PASS] 7.7 - Ensure that node certificates are rotated as appropriate (Manual) (Swarm mode not enabled)
+[PASS] 7.8 - Ensure that CA certificates are rotated as appropriate (Manual) (Swarm mode not enabled)
+[PASS] 7.9 - Ensure that management plane traffic is separated from data plane traffic (Manual) (Swarm mode not enabled)
+[INFO] Score: 7
+

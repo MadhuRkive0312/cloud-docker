@@ -1,0 +1,43 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta http-equiv="refresh" content="15">
+<title>ContainerGuard Dashboard</title>
+<style>
+body{font:15px Arial;background:#f4f6f9;color:#202833;margin:30px}
+main{max-width:1200px;margin:auto}section{background:white;padding:18px;margin:16px 0;border-radius:9px}
+table{width:100%;border-collapse:collapse}td,th{padding:9px;border-bottom:1px solid #ddd;text-align:left}
+small{color:#555}.critical,.error{color:#b00020;font-weight:bold}
+</style></head><body><main>
+<h1>ContainerGuard Security Dashboard</h1>
+<p>Runtime alerts · Forensic reports · CIS benchmark evidence</p>
+<section><h2>Falco Runtime Alerts</h2>
+<table><tr><th>Time</th><th>Rule</th><th>Priority</th><th>Container</th></tr>
+{% for a in alerts %}<tr><td>{{ a.time }}</td><td>{{ a.rule }}</td>
+<td class="{{ a.priority|lower }}">{{ a.priority }}</td><td>{{ a.container }}</td></tr>
+{% else %}<tr><td colspan="4">No custom Falco alerts found.</td></tr>{% endfor %}
+</table></section>
+<section><h2>Forensic Incident Reports</h2>
+<ul>{% for r in reports %}<li><a href="/reports/{{ r.name }}">{{ r.name }}</a></li>
+{% else %}<li>No reports generated yet.</li>{% endfor %}</ul></section>
+
+<section><h2>Trivy Image Vulnerability and Secret Scan</h2>
+<table>
+<tr><th>Image</th><th>Critical</th><th>High</th><th>Secrets</th></tr>
+{% for t in trivy %}
+<tr>
+<td>{{ t.image }}</td>
+<td class="{% if t.critical != 0 %}critical{% endif %}">{{ t.critical }}</td>
+<td>{{ t.high }}</td>
+<td>{{ t.secrets }}</td>
+</tr>
+{% else %}
+<tr><td colspan="4">No Trivy scan reports found.</td></tr>
+{% endfor %}
+</table>
+<p><small>Results are loaded from the saved Trivy build-gate JSON reports.</small></p>
+</section>
+
+<section><h2>CIS Benchmark Results</h2>
+{% for name,content in cis %}<h3>{{ name }}</h3><pre>{{ content }}</pre>
+{% else %}<p>Benchmark files not found in trivy/reports.</p>{% endfor %}
+</section>
+</main></body></html>
